@@ -84,5 +84,4 @@ Before I joined SAIS, I received my B.Sc. degree in Electronic Information Scien
 - IEEE Transactions on Multimedia (TMM)
 
 # 💼 Internship Experience
-- Research Intern, Tencent Hunyuan Frontier (2026.06-2026.12)
-- Research Intern, Tencent Robotics X
+- Research Intern, Tencent Hunyuan
